@@ -1,0 +1,65 @@
+[build-system]
+requires = [
+  "scikit-build-core>=1.0",
+  "pybind11>=2.12",
+]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "ranskit"
+version = "1.0.0"
+description = "Prepared indexed-CDF rANS for learned compression"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  { name = "Alireza Furutanpey" },
+]
+license = "BSD-3-Clause-Clear"
+license-files = [
+  "LICENSE",
+  "THIRD_PARTY_NOTICES",
+]
+dependencies = [
+  "numpy>=1.24",
+]
+
+[project.urls]
+Repository = "https://github.com/rezafuru/RANSKit"
+
+[project.scripts]
+ranskit = "ranskit.__main__:main"
+
+[tool.scikit-build]
+cmake.build-type = "Release"
+wheel.packages = ["src/ranskit"]
+sdist.inclusion-mode = "explicit"
+sdist.include = [
+  "CMakeLists.txt",
+  "LICENSE",
+  "README.md",
+  "THIRD_PARTY_NOTICES",
+  "cpp/include/**",
+  "cpp/src/**",
+  "examples/**",
+  "fixtures/**",
+  "pyproject.toml",
+  "run.sh",
+  "setup.sh",
+  "src/ranskit/**",
+  "sweep.sh",
+]
+sdist.exclude = [
+  ".pytest_cache/**",
+  ".venv/**",
+  "**/__pycache__/**",
+  "**/*.pyc",
+  "build-*/**",
+  "tmp_*.py",
+]
+
+[tool.ruff.lint]
+ignore = ["TRY004"]
+
+[tool.pyright]
+pythonVersion = "3.11"
+reportMissingModuleSource = "none"

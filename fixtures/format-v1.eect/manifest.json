@@ -1,0 +1,85 @@
+{
+  "content_sha256": "sha256:3a5826f5dedad37babb0e7b02650c44eb350c758b271d684b2d5bcd3a06de6ca",
+  "contracts": {
+    "indexed-cdf-offset-sentinel-v1": {
+      "cdf_semantics": "integer-prefix",
+      "symbol_mapping": "offset-with-terminal-sentinel"
+    }
+  },
+  "provenance": {
+    "model": {
+      "name": "synthetic indexed-CDF edge cases"
+    },
+    "producer": {
+      "name": "RANSKit format fixture",
+      "revision": "1"
+    }
+  },
+  "samples": [
+    {
+      "denominators": {
+        "symbols": 12
+      },
+      "id": "edge-cases",
+      "metadata": {},
+      "streams": [
+        {
+          "indexes": {
+            "byte_offset": 104,
+            "count": 12
+          },
+          "ordinal": 0,
+          "reference": {
+            "bitstream_format": "rans64-compressai-v1",
+            "byte_offset": 0,
+            "count": 16
+          },
+          "role": "conditional",
+          "symbols": {
+            "byte_offset": 56,
+            "count": 12
+          },
+          "table": "sha256:ba3e35d8f9e31b14e413c2911978662440cc2c07e1243b6c204a6d732cff309c"
+        }
+      ]
+    }
+  ],
+  "schema": "eec.trace",
+  "storage": {
+    "arrays": {
+      "byte_order": "little",
+      "bytes": 152,
+      "dtype": "int32",
+      "path": "arrays.i32le",
+      "sha256": "sha256:a93d55dd32085032b71822845ce9c07f09530d6c8eaa9f61c038c9bbba416c9b"
+    },
+    "streams": {
+      "bytes": 16,
+      "path": "streams.bin",
+      "sha256": "sha256:c541fd6cad345cf2fab4ecdd86e6502fdded8dc23ffd024dcc891b0cdcae76a9"
+    }
+  },
+  "tables": [
+    {
+      "cdf": {
+        "byte_offset": 0,
+        "count": 10,
+        "layout": "trimmed-rows-concatenated"
+      },
+      "contract": "indexed-cdf-offset-sentinel-v1",
+      "id": "sha256:ba3e35d8f9e31b14e413c2911978662440cc2c07e1243b6c204a6d732cff309c",
+      "label": "synthetic",
+      "lengths": {
+        "byte_offset": 40,
+        "count": 2
+      },
+      "offsets": {
+        "byte_offset": 48,
+        "count": 2
+      },
+      "precision_bits": 16,
+      "rows": 2
+    }
+  ],
+  "version": 1
+}

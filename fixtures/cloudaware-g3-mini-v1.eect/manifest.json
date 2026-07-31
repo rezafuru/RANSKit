@@ -1,0 +1,635 @@
+{
+  "content_sha256": "sha256:73b2797a733424ac0e41be86c4562412e35c451c12086f3632cdf6cc998ab82d",
+  "contracts": {
+    "indexed-cdf-offset-sentinel-v1": {
+      "cdf_semantics": "integer-prefix",
+      "symbol_mapping": "offset-with-terminal-sentinel"
+    }
+  },
+  "provenance": {
+    "data": {
+      "dataset": "AllClear",
+      "selected_capture_ordinals": [
+        32,
+        42,
+        68,
+        98,
+        101,
+        114,
+        122,
+        127
+      ],
+      "selection_seed": 42,
+      "split": "test"
+    },
+    "model": {
+      "M": 192,
+      "N": 192,
+      "checkpoint_sha256": "sha256:b0a821cc3dd93af435fab917dc2dfabcaf2aa1529c7abebb07c3bd8f8eb017eb",
+      "name": "compressai_improved_checkerboard"
+    },
+    "producer": {
+      "name": "CloudAware G3 trace import",
+      "revision": "1"
+    },
+    "source": {
+      "artifact_sha256": "sha256:abeff3071a74f9aa6ca73be53eca8e5777e99eee448b1d56aa925f7611dda858"
+    }
+  },
+  "samples": [
+    {
+      "denominators": {
+        "pixels": 65536
+      },
+      "id": "sample-0000",
+      "metadata": {
+        "capture_ordinal": 32,
+        "cloud_fraction": 1.0,
+        "reference_bpp": 0.00390625
+      },
+      "streams": [
+        {
+          "indexes": {
+            "byte_offset": 128420,
+            "count": 3072
+          },
+          "ordinal": 0,
+          "reference": {
+            "bitstream_format": "rans64-compressai-v1",
+            "byte_offset": 0,
+            "count": 16
+          },
+          "role": "hyper",
+          "symbols": {
+            "byte_offset": 116132,
+            "count": 3072
+          },
+          "table": "sha256:344ab79bbc56cef4493f0a18fd418fbbb3a10d53525b0cab916d72c9917e0f3d"
+        },
+        {
+          "indexes": {
+            "byte_offset": 239012,
+            "count": 24576
+          },
+          "ordinal": 1,
+          "reference": {
+            "bitstream_format": "rans64-compressai-v1",
+            "byte_offset": 16,
+            "count": 8
+          },
+          "role": "anchor",
+          "symbols": {
+            "byte_offset": 140708,
+            "count": 24576
+          },
+          "table": "sha256:4d05fce57c835f9d3d2f9f897ef2b6be721366154aa8eab8735f9d470b83af08"
+        },
+        {
+          "indexes": {
+            "byte_offset": 435620,
+            "count": 24576
+          },
+          "ordinal": 2,
+          "reference": {
+            "bitstream_format": "rans64-compressai-v1",
+            "byte_offset": 24,
+            "count": 8
+          },
+          "role": "non_anchor",
+          "symbols": {
+            "byte_offset": 337316,
+            "count": 24576
+          },
+          "table": "sha256:4d05fce57c835f9d3d2f9f897ef2b6be721366154aa8eab8735f9d470b83af08"
+        }
+      ]
+    },
+    {
+      "denominators": {
+        "pixels": 65536
+      },
+      "id": "sample-0001",
+      "metadata": {
+        "capture_ordinal": 42,
+        "cloud_fraction": 0.55615234375,
+        "reference_bpp": 0.00927734375
+      },
+      "streams": [
+        {
+          "indexes": {
+            "byte_offset": 546212,
+            "count": 3072
+          },
+          "ordinal": 0,
+          "reference": {
+            "bitstream_format": "rans64-compressai-v1",
+            "byte_offset": 32,
+            "count": 16
+          },
+          "role": "hyper",
+          "symbols": {
+            "byte_offset": 533924,
+            "count": 3072
+          },
+          "table": "sha256:344ab79bbc56cef4493f0a18fd418fbbb3a10d53525b0cab916d72c9917e0f3d"
+        },
+        {
+          "indexes": {
+            "byte_offset": 656804,
+            "count": 24576
+          },
+          "ordinal": 1,
+          "reference": {
+            "bitstream_format": "rans64-compressai-v1",
+            "byte_offset": 48,
+            "count": 52
+          },
+          "role": "anchor",
+          "symbols": {
+            "byte_offset": 558500,
+            "count": 24576
+          },
+          "table": "sha256:4d05fce57c835f9d3d2f9f897ef2b6be721366154aa8eab8735f9d470b83af08"
+        },
+        {
+          "indexes": {
+            "byte_offset": 853412,
+            "count": 24576
+          },
+          "ordinal": 2,
+          "reference": {
+            "bitstream_format": "rans64-compressai-v1",
+            "byte_offset": 100,
+            "count": 8
+          },
+          "role": "non_anchor",
+          "symbols": {
+            "byte_offset": 755108,
+            "count": 24576
+          },
+          "table": "sha256:4d05fce57c835f9d3d2f9f897ef2b6be721366154aa8eab8735f9d470b83af08"
+        }
+      ]
+    },
+    {
+      "denominators": {
+        "pixels": 65536
+      },
+      "id": "sample-0002",
+      "metadata": {
+        "capture_ordinal": 68,
+        "cloud_fraction": 0.0457305908203125,
+        "reference_bpp": 0.005859375
+      },
+      "streams": [
+        {
+          "indexes": {
+            "byte_offset": 964004,
+            "count": 3072
+          },
+          "ordinal": 0,
+          "reference": {
+            "bitstream_format": "rans64-compressai-v1",
+            "byte_offset": 108,
+            "count": 24
+          },
+          "role": "hyper",
+          "symbols": {
+            "byte_offset": 951716,
+            "count": 3072
+          },
+          "table": "sha256:344ab79bbc56cef4493f0a18fd418fbbb3a10d53525b0cab916d72c9917e0f3d"
+        },
+        {
+          "indexes": {
+            "byte_offset": 1074596,
+            "count": 24576
+          },
+          "ordinal": 1,
+          "reference": {
+            "bitstream_format": "rans64-compressai-v1",
+            "byte_offset": 132,
+            "count": 16
+          },
+          "role": "anchor",
+          "symbols": {
+            "byte_offset": 976292,
+            "count": 24576
+          },
+          "table": "sha256:4d05fce57c835f9d3d2f9f897ef2b6be721366154aa8eab8735f9d470b83af08"
+        },
+        {
+          "indexes": {
+            "byte_offset": 1271204,
+            "count": 24576
+          },
+          "ordinal": 2,
+          "reference": {
+            "bitstream_format": "rans64-compressai-v1",
+            "byte_offset": 148,
+            "count": 8
+          },
+          "role": "non_anchor",
+          "symbols": {
+            "byte_offset": 1172900,
+            "count": 24576
+          },
+          "table": "sha256:4d05fce57c835f9d3d2f9f897ef2b6be721366154aa8eab8735f9d470b83af08"
+        }
+      ]
+    },
+    {
+      "denominators": {
+        "pixels": 65536
+      },
+      "id": "sample-0003",
+      "metadata": {
+        "capture_ordinal": 98,
+        "cloud_fraction": 0.769439697265625,
+        "reference_bpp": 0.00439453125
+      },
+      "streams": [
+        {
+          "indexes": {
+            "byte_offset": 1381796,
+            "count": 3072
+          },
+          "ordinal": 0,
+          "reference": {
+            "bitstream_format": "rans64-compressai-v1",
+            "byte_offset": 156,
+            "count": 16
+          },
+          "role": "hyper",
+          "symbols": {
+            "byte_offset": 1369508,
+            "count": 3072
+          },
+          "table": "sha256:344ab79bbc56cef4493f0a18fd418fbbb3a10d53525b0cab916d72c9917e0f3d"
+        },
+        {
+          "indexes": {
+            "byte_offset": 1492388,
+            "count": 24576
+          },
+          "ordinal": 1,
+          "reference": {
+            "bitstream_format": "rans64-compressai-v1",
+            "byte_offset": 172,
+            "count": 12
+          },
+          "role": "anchor",
+          "symbols": {
+            "byte_offset": 1394084,
+            "count": 24576
+          },
+          "table": "sha256:4d05fce57c835f9d3d2f9f897ef2b6be721366154aa8eab8735f9d470b83af08"
+        },
+        {
+          "indexes": {
+            "byte_offset": 1688996,
+            "count": 24576
+          },
+          "ordinal": 2,
+          "reference": {
+            "bitstream_format": "rans64-compressai-v1",
+            "byte_offset": 184,
+            "count": 8
+          },
+          "role": "non_anchor",
+          "symbols": {
+            "byte_offset": 1590692,
+            "count": 24576
+          },
+          "table": "sha256:4d05fce57c835f9d3d2f9f897ef2b6be721366154aa8eab8735f9d470b83af08"
+        }
+      ]
+    },
+    {
+      "denominators": {
+        "pixels": 65536
+      },
+      "id": "sample-0004",
+      "metadata": {
+        "capture_ordinal": 101,
+        "cloud_fraction": 0.0,
+        "reference_bpp": 0.0693359375
+      },
+      "streams": [
+        {
+          "indexes": {
+            "byte_offset": 1799588,
+            "count": 3072
+          },
+          "ordinal": 0,
+          "reference": {
+            "bitstream_format": "rans64-compressai-v1",
+            "byte_offset": 192,
+            "count": 32
+          },
+          "role": "hyper",
+          "symbols": {
+            "byte_offset": 1787300,
+            "count": 3072
+          },
+          "table": "sha256:344ab79bbc56cef4493f0a18fd418fbbb3a10d53525b0cab916d72c9917e0f3d"
+        },
+        {
+          "indexes": {
+            "byte_offset": 1910180,
+            "count": 24576
+          },
+          "ordinal": 1,
+          "reference": {
+            "bitstream_format": "rans64-compressai-v1",
+            "byte_offset": 224,
+            "count": 296
+          },
+          "role": "anchor",
+          "symbols": {
+            "byte_offset": 1811876,
+            "count": 24576
+          },
+          "table": "sha256:4d05fce57c835f9d3d2f9f897ef2b6be721366154aa8eab8735f9d470b83af08"
+        },
+        {
+          "indexes": {
+            "byte_offset": 2106788,
+            "count": 24576
+          },
+          "ordinal": 2,
+          "reference": {
+            "bitstream_format": "rans64-compressai-v1",
+            "byte_offset": 520,
+            "count": 240
+          },
+          "role": "non_anchor",
+          "symbols": {
+            "byte_offset": 2008484,
+            "count": 24576
+          },
+          "table": "sha256:4d05fce57c835f9d3d2f9f897ef2b6be721366154aa8eab8735f9d470b83af08"
+        }
+      ]
+    },
+    {
+      "denominators": {
+        "pixels": 65536
+      },
+      "id": "sample-0005",
+      "metadata": {
+        "capture_ordinal": 114,
+        "cloud_fraction": 0.9833984375,
+        "reference_bpp": 0.0087890625
+      },
+      "streams": [
+        {
+          "indexes": {
+            "byte_offset": 2217380,
+            "count": 3072
+          },
+          "ordinal": 0,
+          "reference": {
+            "bitstream_format": "rans64-compressai-v1",
+            "byte_offset": 760,
+            "count": 20
+          },
+          "role": "hyper",
+          "symbols": {
+            "byte_offset": 2205092,
+            "count": 3072
+          },
+          "table": "sha256:344ab79bbc56cef4493f0a18fd418fbbb3a10d53525b0cab916d72c9917e0f3d"
+        },
+        {
+          "indexes": {
+            "byte_offset": 2327972,
+            "count": 24576
+          },
+          "ordinal": 1,
+          "reference": {
+            "bitstream_format": "rans64-compressai-v1",
+            "byte_offset": 780,
+            "count": 36
+          },
+          "role": "anchor",
+          "symbols": {
+            "byte_offset": 2229668,
+            "count": 24576
+          },
+          "table": "sha256:4d05fce57c835f9d3d2f9f897ef2b6be721366154aa8eab8735f9d470b83af08"
+        },
+        {
+          "indexes": {
+            "byte_offset": 2524580,
+            "count": 24576
+          },
+          "ordinal": 2,
+          "reference": {
+            "bitstream_format": "rans64-compressai-v1",
+            "byte_offset": 816,
+            "count": 16
+          },
+          "role": "non_anchor",
+          "symbols": {
+            "byte_offset": 2426276,
+            "count": 24576
+          },
+          "table": "sha256:4d05fce57c835f9d3d2f9f897ef2b6be721366154aa8eab8735f9d470b83af08"
+        }
+      ]
+    },
+    {
+      "denominators": {
+        "pixels": 65536
+      },
+      "id": "sample-0006",
+      "metadata": {
+        "capture_ordinal": 122,
+        "cloud_fraction": 0.0,
+        "reference_bpp": 0.0166015625
+      },
+      "streams": [
+        {
+          "indexes": {
+            "byte_offset": 2635172,
+            "count": 3072
+          },
+          "ordinal": 0,
+          "reference": {
+            "bitstream_format": "rans64-compressai-v1",
+            "byte_offset": 832,
+            "count": 24
+          },
+          "role": "hyper",
+          "symbols": {
+            "byte_offset": 2622884,
+            "count": 3072
+          },
+          "table": "sha256:344ab79bbc56cef4493f0a18fd418fbbb3a10d53525b0cab916d72c9917e0f3d"
+        },
+        {
+          "indexes": {
+            "byte_offset": 2745764,
+            "count": 24576
+          },
+          "ordinal": 1,
+          "reference": {
+            "bitstream_format": "rans64-compressai-v1",
+            "byte_offset": 856,
+            "count": 76
+          },
+          "role": "anchor",
+          "symbols": {
+            "byte_offset": 2647460,
+            "count": 24576
+          },
+          "table": "sha256:4d05fce57c835f9d3d2f9f897ef2b6be721366154aa8eab8735f9d470b83af08"
+        },
+        {
+          "indexes": {
+            "byte_offset": 2942372,
+            "count": 24576
+          },
+          "ordinal": 2,
+          "reference": {
+            "bitstream_format": "rans64-compressai-v1",
+            "byte_offset": 932,
+            "count": 36
+          },
+          "role": "non_anchor",
+          "symbols": {
+            "byte_offset": 2844068,
+            "count": 24576
+          },
+          "table": "sha256:4d05fce57c835f9d3d2f9f897ef2b6be721366154aa8eab8735f9d470b83af08"
+        }
+      ]
+    },
+    {
+      "denominators": {
+        "pixels": 65536
+      },
+      "id": "sample-0007",
+      "metadata": {
+        "capture_ordinal": 127,
+        "cloud_fraction": 0.0,
+        "reference_bpp": 0.02587890625
+      },
+      "streams": [
+        {
+          "indexes": {
+            "byte_offset": 3052964,
+            "count": 3072
+          },
+          "ordinal": 0,
+          "reference": {
+            "bitstream_format": "rans64-compressai-v1",
+            "byte_offset": 968,
+            "count": 24
+          },
+          "role": "hyper",
+          "symbols": {
+            "byte_offset": 3040676,
+            "count": 3072
+          },
+          "table": "sha256:344ab79bbc56cef4493f0a18fd418fbbb3a10d53525b0cab916d72c9917e0f3d"
+        },
+        {
+          "indexes": {
+            "byte_offset": 3163556,
+            "count": 24576
+          },
+          "ordinal": 1,
+          "reference": {
+            "bitstream_format": "rans64-compressai-v1",
+            "byte_offset": 992,
+            "count": 112
+          },
+          "role": "anchor",
+          "symbols": {
+            "byte_offset": 3065252,
+            "count": 24576
+          },
+          "table": "sha256:4d05fce57c835f9d3d2f9f897ef2b6be721366154aa8eab8735f9d470b83af08"
+        },
+        {
+          "indexes": {
+            "byte_offset": 3360164,
+            "count": 24576
+          },
+          "ordinal": 2,
+          "reference": {
+            "bitstream_format": "rans64-compressai-v1",
+            "byte_offset": 1104,
+            "count": 76
+          },
+          "role": "non_anchor",
+          "symbols": {
+            "byte_offset": 3261860,
+            "count": 24576
+          },
+          "table": "sha256:4d05fce57c835f9d3d2f9f897ef2b6be721366154aa8eab8735f9d470b83af08"
+        }
+      ]
+    }
+  ],
+  "schema": "eec.trace",
+  "storage": {
+    "arrays": {
+      "byte_order": "little",
+      "bytes": 3458468,
+      "dtype": "int32",
+      "path": "arrays.i32le",
+      "sha256": "sha256:92a089f8f62f30289f6008c01c516dfc5b181fcb6f42396408882b171b0a3a13"
+    },
+    "streams": {
+      "bytes": 1180,
+      "path": "streams.bin",
+      "sha256": "sha256:ff8777dae0ef9cee1a4cedec2922912082bb9dfc870e2a451ea787afeaf51aa6"
+    }
+  },
+  "tables": [
+    {
+      "cdf": {
+        "byte_offset": 0,
+        "count": 27256,
+        "layout": "trimmed-rows-concatenated"
+      },
+      "contract": "indexed-cdf-offset-sentinel-v1",
+      "id": "sha256:4d05fce57c835f9d3d2f9f897ef2b6be721366154aa8eab8735f9d470b83af08",
+      "label": "y",
+      "lengths": {
+        "byte_offset": 109024,
+        "count": 64
+      },
+      "offsets": {
+        "byte_offset": 109280,
+        "count": 64
+      },
+      "precision_bits": 16,
+      "rows": 64
+    },
+    {
+      "cdf": {
+        "byte_offset": 109536,
+        "count": 1265,
+        "layout": "trimmed-rows-concatenated"
+      },
+      "contract": "indexed-cdf-offset-sentinel-v1",
+      "id": "sha256:344ab79bbc56cef4493f0a18fd418fbbb3a10d53525b0cab916d72c9917e0f3d",
+      "label": "z",
+      "lengths": {
+        "byte_offset": 114596,
+        "count": 192
+      },
+      "offsets": {
+        "byte_offset": 115364,
+        "count": 192
+      },
+      "precision_bits": 16,
+      "rows": 192
+    }
+  ],
+  "version": 1
+}
