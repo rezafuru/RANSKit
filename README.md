@@ -258,3 +258,23 @@ setup.sh                sibling environment setup
 run.sh                  default verification and benchmark
 sweep.sh                bounded fixture/sample-count sweep
 ```
+
+
+# Citation
+
+Please cite the original work if you use RANSKit for your projects.
+
+[[Preprint]](https://arxiv.org/abs/2608.01457)
+
+```bibtex
+@misc{furutanpey2026clearweightedbitallocationsatellite,
+      title={Clear-Weighted Bit Allocation for Satellite Downlinks}, 
+      author={Alireza Furutanpey and Qiyang Zhang and Yujie Huang and Philipp Raith and Schahram Dustdar},
+      year={2026},
+      eprint={2608.01457},
+      archivePrefix={arXiv},
+      primaryClass={cs.NI},
+      url={https://arxiv.org/abs/2608.01457}, 
+}
+```
+
